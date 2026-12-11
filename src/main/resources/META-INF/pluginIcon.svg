@@ -1,0 +1,9 @@
+<!-- 外掛圖示（40x40，顯示在 Settings → Plugins 與 Marketplace） -->
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <path d="M9.6 18.5H29.4L28 34H11L9.6 18.5Z" fill="#3FB8C6"/>
+  <circle cx="15.5" cy="27" r="1.9" fill="#FFFFFF" fill-opacity="0.85"/>
+  <circle cx="21.5" cy="23.2" r="1.4" fill="#FFFFFF" fill-opacity="0.85"/>
+  <circle cx="18.5" cy="30.8" r="1.1" fill="#FFFFFF" fill-opacity="0.85"/>
+  <path d="M7.5 6H31.5L29 36.5H10L7.5 6Z" stroke="#6C707E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M25 7.5A7.5 7.5 0 0 1 38.5 11.8L25 7.5Z" fill="#62B543" stroke="#3D8C2A" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

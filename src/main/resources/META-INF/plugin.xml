@@ -1,0 +1,38 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>com.ghostbb.gin-endpoints</id>
+    <name>Gin Endpoints</name>
+    <vendor>ghostbb</vendor>
+
+    <description><![CDATA[
+    Lists every <a href="https://github.com/gin-gonic/gin">gin</a> route in your Go project with the real path it is served at,
+    including all router group prefixes &mdash; even when groups are passed through function parameters,
+    struct fields, constructors, return values or interface methods across packages.
+    <ul>
+      <li><b>Gin Routes</b> tool window: method, path, handler and location; filter and jump to source.</li>
+      <li><b>Search Everywhere</b> tab: search by path, <code>POST /users</code>, or paste a real URL such as <code>/api/v1/users/42</code>.</li>
+      <li>Inline hints showing the resolved path at the end of each <code>GET / POST / ...</code> registration;
+          click a hint to copy the path, the URL or a cURL command, or to jump to the handler.</li>
+      <li>Contributes a <b>Gin</b> framework to the built-in Endpoints tool window (GoLand / IntelliJ IDEA Ultimate), and resolves gin routes in the built-in URL search and HTTP Client.</li>
+    </ul>
+    Supports <code>GET POST PUT PATCH DELETE HEAD OPTIONS Any Handle Match Static StaticFS StaticFile StaticFileFS</code>,
+    path constants, string concatenation, <code>fmt.Sprintf</code> and <code>path.Join</code>.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.plugins.go</depends>
+    <depends optional="true" config-file="gin-endpoints-microservices.xml">com.intellij.microservices.ui</depends>
+
+    <resource-bundle>messages.GinBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="GinRoutes"
+                    anchor="right"
+                    icon="/icons/ginToolWindow.svg"
+                    factoryClass="com.ghostbb.ginendpoints.ui.GinRoutesToolWindowFactory"/>
+
+        <postStartupActivity implementation="com.ghostbb.ginendpoints.hints.GinRouteInlayStartup"/>
+
+        <searchEverywhereContributor implementation="com.ghostbb.ginendpoints.search.GinRouteSearchContributorFactory"/>
+    </extensions>
+</idea-plugin>

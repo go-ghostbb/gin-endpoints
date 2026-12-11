@@ -1,0 +1,10 @@
+# Gradle / IntelliJ Platform 建置產物
+.gradle
+.kotlin
+.intellijPlatform
+build
+
+.idea
+*.iml
+
+.DS_Store

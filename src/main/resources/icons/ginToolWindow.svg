@@ -1,0 +1,6 @@
+<!-- 右側工具視窗按鈕的圖示（單色，依新版 UI 規範；IDE 會依主題自動改色） -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M3.9 7.5H11.6L11.05 13.5H4.45L3.9 7.5Z" fill="#6C707E"/>
+  <path d="M3 2.5H12.5L11.5 14.5H4L3 2.5Z" stroke="#6C707E" stroke-linejoin="round"/>
+  <path d="M10.2 3.2A3 3 0 0 1 15.6 4.9L10.2 3.2Z" stroke="#6C707E" stroke-width="0.9" stroke-linejoin="round"/>
+</svg>

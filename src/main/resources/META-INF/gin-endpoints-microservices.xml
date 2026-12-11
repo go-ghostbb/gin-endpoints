@@ -1,0 +1,6 @@
+<idea-plugin>
+    <extensions defaultExtensionNs="com.intellij">
+        <microservices.endpointsProvider implementation="com.ghostbb.ginendpoints.endpoints.GinEndpointsProvider"/>
+        <microservices.urlResolverFactory implementation="com.ghostbb.ginendpoints.endpoints.GinUrlResolverFactory"/>
+    </extensions>
+</idea-plugin>

@@ -1,0 +1,8 @@
+<!-- Gin 路由圖示（16x16，暗色主題） -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M3.9 7.5H11.6L11.05 13.5H4.45L3.9 7.5Z" fill="#3FB8C6"/>
+  <circle cx="6.3" cy="10.6" r="0.75" fill="#FFFFFF" fill-opacity="0.85"/>
+  <circle cx="8.6" cy="9.2" r="0.55" fill="#FFFFFF" fill-opacity="0.85"/>
+  <path d="M3 2.5H12.5L11.5 14.5H4L3 2.5Z" stroke="#CED0D6" stroke-linejoin="round"/>
+  <path d="M10.2 3.2A3 3 0 0 1 15.6 4.9L10.2 3.2Z" fill="#5FB865" stroke="#8FD18E" stroke-width="0.8" stroke-linejoin="round"/>
+</svg>
